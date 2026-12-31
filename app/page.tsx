@@ -262,11 +262,12 @@ export default function Home() {
             </div>
           </div>
           {/* SYNESTHESIA */}
-          <div className="group md:col-span-2 rounded-3xl border border-white/10 bg-white/[0.03] p-10 transition duration-500 hover:-translate-y-1 hover:border-purple-400/30 hover:bg-white/[0.05] hover:shadow-[0_20px_80px_rgba(88,28,135,0.15)]">
+          <div className="group rounded-3xl border border-white/10 bg-white/[0.03] p-8 transition duration-300 hover:-translate-y-1 hover:border-purple-400/30 hover:bg-white/[0.05]">
             <div className="mb-8 flex items-start justify-between">
               <span className="rounded-full border border-fuchsia-400/20 bg-fuchsia-500/10 px-3 py-1 text-xs text-fuchsia-300">
                 Interactive Web Experience
               </span>
+
               <div className="flex gap-4">
                 <a
                   href="https://github.com/JanmejayRatwal/SYNESTHESIA-violet"
@@ -276,6 +277,7 @@ export default function Home() {
                 >
                   GitHub ↗
                 </a>
+
                 <a
                   href="https://surprise.janmejayr.com/synesthesia"
                   target="_blank"
@@ -287,37 +289,45 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="mb-8 flex h-56 items-center justify-center overflow-hidden rounded-2xl border border-fuchsia-400/10 bg-[radial-gradient(ellipse_at_center,_rgba(126,34,206,0.22),_rgba(8,0,15,0.96)_70%)]">
+            <h3 className="text-2xl font-semibold">
+              SYNESTHESIA
+            </h3>
+
+            <div className="mb-8 mt-6 flex h-36 items-center justify-center overflow-hidden rounded-2xl border border-fuchsia-400/10 bg-[radial-gradient(ellipse_at_center,_rgba(126,34,206,0.22),_rgba(8,0,15,0.96)_70%)]">
               <div className="text-center">
-                <p className="text-xs uppercase tracking-[0.45em] text-fuchsia-200/50">
+                <p className="text-[10px] uppercase tracking-[0.35em] text-fuchsia-200/50">
                   An immersive experience
                 </p>
-                <h3 className="mt-4 bg-gradient-to-r from-fuchsia-200 via-purple-200 to-indigo-300 bg-clip-text text-4xl font-semibold tracking-[0.12em] text-transparent sm:text-5xl">
+                <p className="mt-3 bg-gradient-to-r from-fuchsia-200 via-purple-200 to-indigo-300 bg-clip-text text-2xl font-semibold tracking-[0.12em] text-transparent">
                   SYNESTHESIA
-                </h3>
-                <p className="mt-3 text-xs tracking-[0.25em] text-white/35">
-                  A MOMENT MADE INTERACTIVE
                 </p>
               </div>
             </div>
 
-            <h3 className="text-3xl font-semibold sm:text-4xl">
-              SYNESTHESIA
-            </h3>
-            <p className="mt-5 max-w-3xl text-lg leading-8 text-white/50">
+            <p className="mt-4 leading-7 text-white/50">
               An immersive, interactive web experience built with Next.js,
               combining a dark cosmic visual atmosphere with motion and
               storytelling to create a memorable personal experience.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-2">
-              <span className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs text-white/60">Next.js</span>
-              <span className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs text-white/60">TypeScript</span>
-              <span className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs text-white/60">Tailwind CSS</span>
-              <span className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs text-white/60">Animation</span>
+              <span className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs text-white/60">
+                Next.js
+              </span>
+
+              <span className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs text-white/60">
+                TypeScript
+              </span>
+
+              <span className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs text-white/60">
+                Tailwind CSS
+              </span>
+
+              <span className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs text-white/60">
+                Animation
+              </span>
             </div>
           </div>
-
           <div className="group rounded-3xl border border-white/10 bg-white/[0.03] p-8 transition duration-300 hover:-translate-y-1 hover:border-purple-400/30 hover:bg-white/[0.05]">
             <div className="mb-8 flex items-start justify-between">
               <span className="rounded-full border border-purple-400/20 bg-purple-500/10 px-3 py-1 text-xs text-purple-300">
